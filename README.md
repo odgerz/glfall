@@ -10,6 +10,10 @@
 
 *VLF view: simulated 96.0 kS/s band cropped below 300 Hz, FFT 2048, with sferics, whistlers, and station carriers.*
 
+![glfall phosphor colormap with live mouse frequency readout](screenshots/glfall-phosphor.png)
+
+*Phosphor colormap: simulated 99.531 MHz band at 2.40 MS/s, with the live mouse frequency and level readout (99.7131 MHz, -80.2 dB).*
+
 Native Linux **C11 + SDL2 + OpenGL 2.1**. No Qt, no GNU Radio, no FFTW, no ALSA headers, no external fonts or textures.
 
 ## Features
