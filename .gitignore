@@ -1,0 +1,4 @@
+glfall
+src/*.o
+*.o
+*.tar.gz
